@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amigos e Bichos SP</title>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" style="font-family: 'Fredoka', sans-serif; font-weight: 800;">
+            Abrigo de Afeto ☎️
+        </div>
+        <nav>   
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Quem Somos</a></li>
+        <li><a href="concientizacao.html">Concientização</a></li>
+        <li><a href="doacao.html">Quero Doar</a></li>
+        <li><a href="doacao.html" style="color: #564b83;">Contato</a></li> 
+    </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section class="pag-contato">
+        
+        <div class="contato-card-form">
+            <h2>Precisa de ajuda?</h2>
+            
+            <form action="https://formspree.io/f/xwpgbanr" method="post">
+                
+                <div class="form-row">
+                    <input type="text" name="nome" placeholder="Seu nome" required>
+                    <input type="tel" name="telefone" placeholder="Número para contato">
+                </div>
+
+                <div class="form-row">
+                    <input type="email" name="email" placeholder="Seu email" required>
+                    <input type="text" name="assunto" placeholder="Assunto">
+                </div>
+
+                <select name="tipo-ajuda">
+                    <option value="" disabled selected>Saber mais informações sobre adoção</option>
+                    <option value="adotar">Quero Adotar</option>
+                    <option value="doar">Quero Doar/Ser Voluntário</option>
+                    <option value="duvida">Outras Dúvidas</option>
+                </select>
+                
+                <textarea name="mensagem" rows="6" placeholder="Descreva sua mensagem" required></textarea>
+                
+                <button type="submit" class="btn-enviar-form">Enviar mensagem</button>
+
+            </form>
+        </div>
+    </section>
+</main>
+
+    <footer>
+        <p>&copy; 2025 Amigos e Bichos. Feito com amor.</p>
+    </footer>
+
+    <a href="https://wa.me/5511999999999" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Adoção</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">A escolha certa!❤️</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Quem Somos</a></li>
+                <li><a href="concientizacao.html">Concientização</a></li>
+                <li><a href="doacao.html">Quero Doar</a></li>
+                <li><a href="contato.html">Contato</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <section class="pag-contato">
+        <div class="contato-card-form">
+            <h2 id="titulo-adocao" style="color: #7f48ac;">Formulário de Adoção</h2>
+                <p style="margin-bottom: 30px; color: #666; text-align: center;">Preencha com carinho para avaliarmos seu perfil.</p>
+            
+            <form action="https://formspree.io/f/xpwvrkjr" method="post">
+                
+                <h3 style="margin-bottom: 15px; color: #564b83; border-bottom: 2px solid #fde910; padding-bottom: 5px;">Dados Pessoais</h3>
+                
+                <div class="form-row">
+                    <input type="text" name="nome" placeholder="Nome Completo" required>
+                    <input type="text" name="nascimento" placeholder="Data de Nascimento" onfocus="(this.type='date')" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="email" name="email" placeholder="E-mail" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="tel" name="celular" placeholder="Telefone Celular (com DDD)" required>
+                    <input type="tel" name="fixo" placeholder="Telefone Fixo (opcional)">
+                </div>
+
+                <div class="form-row">
+                    <input type="text" name="facebook" placeholder="Link do Facebook">
+                    <input type="text" name="instagram" placeholder="Link do Instagram (@seuusuario)">
+                </div>
+
+                <div class="form-row">
+                    <input type="text" name="ocupacao" placeholder="Qual sua ocupação/profissão?" required>
+                    <input type="text" name="horario_trabalho" placeholder="Horário de trabalho? Trabalha em casa ou fora?" required>
+                </div>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Outras pessoas moram com você?</label>
+                <textarea name="moradores" rows="3" placeholder="Se sim, informe quantas pessoas, grau de parentesco e idade de todos." required></textarea>
+
+
+                <h3 style="margin: 30px 0 15px; color: #564b83; border-bottom: 2px solid #fde910; padding-bottom: 5px;">Endereço</h3>
+                
+                <div class="form-row">
+                    <input type="text" id="cep" name="cep" placeholder="CEP" onblur="buscarCep()" maxlength="9" required>
+                    <input type="text" id="rua" name="rua" placeholder="Rua" readonly style="background-color: #e0e0e0;">
+                </div>
+                
+                <div class="form-row">
+                    <input type="number" name="numero" placeholder="Número" required>
+                    <input type="text" name="bairro" id="bairro" placeholder="Bairro" readonly style="background-color: #e0e0e0;">
+                </div>
+                
+                <div class="form-row">
+                    <input type="text" id="cidade" name="cidade" placeholder="Cidade" readonly style="background-color: #e0e0e0;">
+                    <input type="text" name="complemento" placeholder="Complemento (apto, bloco, casa fundos...)">
+                </div>
+
+
+                <h3 style="margin: 30px 0 15px; color: #564b83; border-bottom: 2px solid #fde910; padding-bottom: 5px;">Sobre a Adoção e o Lar</h3>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Você se interessou por qual animal?</label>
+                <input type="text" name="nome_animal" placeholder="Informe aqui o nome do animal" required>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">É permitido ter animais onde você mora?</label>
+                <select name="permitido_animais" required>
+                    <option value="">Selecione...</option>
+                    <option value="Sim">Sim</option>
+                    <option value="Nao">Não</option>
+                    <option value="Preciso Verificar">Preciso verificar</option>
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">O local onde o animal irá viver é:</label>
+                <select name="tipo_imovel" required>
+                    <option value="">Selecione...</option>
+                    <option value="Casa propria">Casa própria</option>
+                    <option value="Casa propria quintal exclusivo">Casa própria com quintal exclusivo</option>
+                    <option value="Casa propria quintal compartilhado">Casa própria com quintal compartilhado</option>
+                    <option value="Ap proprio com tela">Apartamento próprio (com telas)</option>
+                    <option value="Ap proprio sem tela">Apartamento próprio (sem telas)</option>
+                    <option value="Ap alugado com tela">Apartamento alugado (com telas)</option>
+                    <option value="Ap alugado sem tela">Apartamento alugado (sem telas)</option>
+                    <option value="Outro">Outro</option>
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Por que decidiu adotar? Todos concordam?</label>
+                <textarea name="motivo_adocao" rows="3" placeholder="Conte um pouco sobre a decisão da família..." required></textarea>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">O animal terá acesso à rua sozinho?</label>
+                <select name="acesso_rua" required>
+                    <option value="Nao">Não</option>
+                    <option value="Sim">Sim</option>
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Há possibilidade de fuga?</label>
+                <select name="possibilidade_fuga" required>
+                    <option value="Nao">Não</option>
+                    <option value="Sim">Sim</option>
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Descreva o portão/muros de onde você mora:</label>
+                <input type="text" name="descricao_portao" placeholder="Ex: Portão de grade fechada, muro alto..." required>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Quais áreas o animal terá acesso?</label>
+                <textarea name="areas_acesso" rows="3" placeholder="Ex: Casa toda, quintal, dormirá dentro de casa..." required></textarea>
+
+
+                <h3 style="margin: 30px 0 15px; color: #564b83; border-bottom: 2px solid #fde910; padding-bottom: 5px;">Histórico com Animais</h3>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Hoje você tem outros animais?</label>
+                <select name="tem_animais_hoje" required>
+                    <option value="">Selecione...</option>
+                    <option value="Nao">Não</option>
+                    <option value="Sim">Sim</option>
+                </select>
+
+                <input type="text" name="quais_animais_hoje" placeholder="Se sim, quais e quantos?" style="margin-top: 5px;">
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">Você já teve outros animais antes?</label>
+                <select name="ja_teve_animais" required>
+                    <option value="Nao">Não</option>
+                    <option value="Sim">Sim</option>
+                </select>
+
+                <label style="display:block; margin-bottom:10px; color:#555; font-weight:bold;">O que aconteceu com ele(a)?</label>
+                <textarea name="historico_animais" rows="3" placeholder="Faleceu de velhice, doei, fugiu..." required></textarea>
+
+                <button type="submit" class="btn-enviar-form" style="margin-top: 20px;">Enviar Formulário</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+    <script>
+        function buscarCep() {
+            let cep = document.getElementById('cep').value.replace(/\D/g, ''); // Limpa o CEP
+            
+            if (cep != "") {
+                // Preenche com "..." enquanto carrega
+                document.getElementById('rua').value = "...";
+                document.getElementById('bairro').value = "...";
+                document.getElementById('cidade').value = "...";
+
+                // Consulta a API ViaCEP
+                let script = document.createElement('script');
+                script.src = 'https://viacep.com.br/ws/'+ cep + '/json/?callback=meu_callback';
+                document.body.appendChild(script);
+            }
+        }
+
+        // Função que recebe a resposta do ViaCEP
+        function meu_callback(conteudo) {
+            if (!("erro" in conteudo)) {
+                // Atualiza os campos com os valores.
+                document.getElementById('rua').value = conteudo.logradouro;
+                document.getElementById('bairro').value = conteudo.bairro;
+                document.getElementById('cidade').value = conteudo.localidade;
+            } else {
+                alert("CEP não encontrado.");
+                document.getElementById('rua').value = "";
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+    
+</body>
+</html>

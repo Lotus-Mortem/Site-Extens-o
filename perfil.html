@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Pet - Amigos e Bichos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" style="font-family: 'Fredoka', sans-serif; font-weight: 800;">
+            Conhecendo meu Amigo ❤️
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Voltar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" id="detalhes-pet" style="margin-top: 50px; margin-bottom: 50px;">
+    
+    <div class="perfil-card-nina">
+        
+        <div class="lado-fotos">
+            <div class="foto-container-principal">
+                <img id="foto-principal" src="" alt="Foto do Pet">
+            </div>
+            
+            <div id="galeria-extras" class="minis-fotos"></div>
+        </div>
+
+        <div class="lado-infos">
+            
+            <h1 id="nome-pet-perfil">Nome do Pet</h1>
+
+            <div class="tags-container">
+                <div class="tag-pill">Temperamento: <b id="temperamento-pet">...</b></div>
+                <div class="tag-pill">Idade: <b id="idade-pet">...</b></div>
+                <div class="tag-pill">Peso: <b id="peso-pet">...</b></div>
+                <div class="tag-pill">Porte: <b id="porte-pet">...</b></div>
+            </div>
+
+            <h3 class="titulo-historia">Minha História</h3>
+            <div class="caixa-historia">
+                <p id="historia-pet">Carregando história...</p>
+            </div>
+
+            <button class="btn-adotar-nina" onclick="irParaAdocao()">
+                QUERO ADOTAR <i class="fa-solid fa-heart"></i>
+            </button>
+        
+        </div>
+
+    </div>
+
+        <p style="color: #666; text-align: center; margin-top: 30px; font-weight: bold;">
+    Adote com responsabilidade e lembre-se que animal não é descartável!
+</p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Amigos e Bichos. Feito com amor.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

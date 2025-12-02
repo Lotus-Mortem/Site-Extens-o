@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça sua Doação - Amigos e Bichos</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" style="font-family: 'Fredoka', sans-serif; font-weight: 800;">
+            Faça sua doação - Amigos e Bichos SP
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Quem Somos</a></li>
+                <li><a href="concientizacao.html">Concientização</a></li>  
+                <li><a href="doacao.html" style="color: #564b83;">Quero Doar</a></li>     
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="margin-top: 50px;">
+    
+    <section class="secao-doacao">
+        
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-size: 2rem; color: #323232dd;">
+                O quanto você doa define <span style="color: #7430ab;">novos destinos!</span>
+            </h2>
+            <p style="color: #666;">Faça parte do clube de doadores e garanta o bem-estar dos nossos resgatados.</p>
+        </div>
+
+        <div class="grid-doacao">
+            
+            <div class="coluna-opcoes">
+                
+                <div class="area-pagamento-real">
+                    
+                    <h3 class="titulo-pagamento">Faça sua doação:</h3>
+
+                    <div class="box-pix">
+                        <span class="badge-pix"><i class="fa-brands fa-pix"></i> Pix Itaú</span>
+                        
+                        <img src="img/qrcode.jpg" alt="QR Code Pix" class="img-qrcode">
+                        
+                        <p class="chave-pix-texto">Chave Pix (CNPJ/Email):</p>
+                        <div class="caixa-copiar">
+                            <span>38.625.546/0001-00</span> <button onclick="copiarPix()" title="Copiar"><i class="fa-regular fa-copy"></i></button>
+                        </div>
+                    </div>
+
+                    <p style="margin: 20px 0 10px; font-weight: bold; color: #564b83;">Ou pague com cartão:</p>
+                    
+                    <a href="https://link.mercadopago.com.br/doeagora2024" target="_blank" class="btn-mercado-pago">
+                        Pagar via Mercado Pago <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="coluna-fotos">
+    <div class="fotos-grid">
+    
+    <div class="box-exemplo">
+        <img src="img/Lolla_antes.jpg" alt="Antes">
+        <div class="tag-preta">Resgate</div>
+    </div>
+
+    <div class="box-exemplo">
+        <img src="img/Lolla_depois.jpg" alt="Depois">
+        <div class="tag-preta">Feliz</div>
+    </div>
+
+    <div class="box-exemplo">
+        <img src="img/Pedrinho_antes.jpg" alt="Antes">
+        <div class="tag-preta">Tratamento</div>
+    </div>
+
+    <div class="box-exemplo">
+        <img src="img/Pedrinho_depois.jpg" alt="Depois">
+        <div class="tag-preta">Saudável</div>
+    </div>
+
+</div>
+    <p class="legenda-foto">"Histórias reais de transformação."</p>
+</div>
+
+        </div>
+    </section>
+
+    <section class="pilares-doacao">
+        <h2 style="color: #323232dd; font-size: 1.8rem; margin-bottom: 30px;">
+            Uma realidade que pode ser <span style="color: #7f48ac;">mudada!</span>
+        </h2>
+        
+        <div class="grid-pilares">
+            <div class="card-pilar">
+                <div class="icone-pilar" style="color: #564b83;">🐾</div>
+                <h3 style="color: #564b83;">Resgate</h3>
+                <p>Acolhimento, tratamento e adoção responsável.</p>
+            </div>
+            <div class="card-pilar">
+                <div class="icone-pilar" style="color: #16B995;">📚</div>
+                <h3 style="color: #564b83;">Educação</h3>
+                <p>Palestras e conscientização em escolas.</p>
+            </div>
+            <div class="card-pilar">
+                <div class="icone-pilar" style="color: #FFB900;">⚖️</div>
+                <h3 style="color: #564b83;">Direitos</h3>
+                <p>Políticas públicas de proteção animal.</p>
+            </div>
+        </div>
+
+        
+    </section>
+
+</main>
+
+    <footer>
+        <p>&copy; 2025 Amigos e Bichos. Feito com amor.</p>
+    </footer>
+
+    <script>
+        function copiarPix() {
+            const chave = "38.625.546/0001-00"; // Mude para sua chave real aqui também
+            navigator.clipboard.writeText(chave).then(() => {
+                alert("Chave Pix copiada com sucesso!");
+            });
+        }
+    </script>
+
+</body>
+</html>
